@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --font-playfair: "Playfair Display", serif;
+  --font-montserrat: "Montserrat", sans-serif;
+}
+
+
+@layer base {
+  body {
+    background-image: url('./assets/images/paper_bg.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+  }
+}
